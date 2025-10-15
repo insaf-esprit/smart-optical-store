@@ -1,0 +1,143 @@
+/* ===== STYLE SMART OPTICAL STORE (Édition Optique Élégante) ===== */
+/* Palette : Bleu nuit, Bleu clair, Gris argenté, Blanc pur */
+
+/* ===== RESET ===== */
+* {
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    outline: none;
+}
+
+/* ===== FOND GÉNÉRAL ===== */
+QMainWindow, QWidget, QDialog {
+    background-color: #F4F7FB;
+}
+
+/* ===== TITRE PRINCIPAL ===== */
+QLabel#headerTitle {
+    font-size: 22px;
+    font-weight: bold;
+    color: #FFFFFF;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #1E3C72, stop:1 #2A7DE1);
+    border-radius: 10px;
+    padding: 10px 20px;
+    text-align: center;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* ===== GROUP BOX ===== */
+QGroupBox {
+    background-color: #FFFFFF;
+    border: 2px solid #D6DEE8;
+    border-radius: 12px;
+    margin-top: 10px;
+    padding: 15px;
+    font-size: 14px;
+    color: #1E3C72;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 6px 12px;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #1E3C72, stop:1 #2A7DE1);
+    color: white;
+    border-radius: 8px;
+}
+
+/* ===== CHAMPS ===== */
+QLineEdit, QComboBox, QDateEdit {
+    background-color: white;
+    border: 1.8px solid #D6DEE8;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 13px;
+    color: #1E3C72;
+    transition: 0.3s ease;
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border-color: #2A7DE1;
+    box-shadow: 0 0 6px rgba(42,125,225,0.3);
+}
+
+/* ===== BOUTONS ===== */
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #1E3C72, stop:1 #2A7DE1);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 13px;
+    margin: 4px;
+    min-width: 100px;
+    transition: all 0.3s ease;
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #2A7DE1, stop:1 #5EB8F4);
+    transform: translateY(-2px);
+    box-shadow: 0 3px 6px rgba(42,125,225,0.3);
+}
+
+QPushButton:pressed {
+    background-color: #1E3C72;
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* ===== TABLE ===== */
+QTableWidget {
+    background-color: white;
+    border: 1.5px solid #D6DEE8;
+    border-radius: 10px;
+    gridline-color: #D6DEE8;
+    alternate-background-color: #F8FAFD;
+    selection-background-color: #2A7DE1;
+    selection-color: white;
+    font-size: 12px;
+}
+
+QHeaderView::section {
+    background-color: #1E3C72;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    border: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+/* ===== LABELS GÉNÉRAUX ===== */
+QLabel {
+    color: #1E3C72;
+    font-size: 13px;
+    background: transparent;
+}
+
+/* ===== BARRE DE MENU ===== */
+QMenuBar {
+    background-color: #1E3C72;
+    color: white;
+}
+
+QMenuBar::item:selected {
+    background-color: #2A7DE1;
+}
+
+/* ===== SCROLLBAR ===== */
+QScrollBar:vertical {
+    background-color: #EAF0F8;
+    width: 12px;
+    border-radius: 6px;
+}
+QScrollBar::handle:vertical {
+    background-color: #2A7DE1;
+    border-radius: 6px;
+}
