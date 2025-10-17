@@ -4,10 +4,27 @@
 #include <QDir>
 #include <QMessageBox>
 #include "mainwindow.h"
+#include "connexion.h"
 
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
+    connexion c;
+    MainWindow w;
+    bool test=c.createconnect();
+    if(test)
+    {w.show();
+        QMessageBox::information(nullptr, QObject::tr("database is open"),
+                                 QObject::tr("connection successful.\n"
+                                             "Click Cancel to exit."), QMessageBox::Cancel);
+
+    }
+    else
+        QMessageBox::critical(nullptr, QObject::tr("database is not open"),
+                              QObject::tr("connection failed.\n"
+                                          "Click Cancel to exit."), QMessageBox::Cancel);
+
+
 
     qDebug() << "Dossier courant:" << QDir::currentPath();
     qDebug() << "Dossier de l'application:" << QCoreApplication::applicationDirPath();
@@ -18,7 +35,8 @@ int main(int argc, char *argv[])
         QCoreApplication::applicationDirPath() + "/style.qss",
         "../style.qss",
         "../../style.qss",
-        ":/style.qss"
+        ":/style.qss",
+        ":/new/prefix1/style.qss"
     };
 
     bool styleLoaded = false;
@@ -57,6 +75,7 @@ int main(int argc, char *argv[])
 
     MainWindow window;
     window.show();
+
 
     return app.exec();
 }
